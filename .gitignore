@@ -1,0 +1,9 @@
+# Showcase repo: docs and images only. Everything else stays out.
+*.mp4
+*.mov
+*.psd
+*.zip
+.env*
+Thumbs.db
+desktop.ini
+.DS_Store

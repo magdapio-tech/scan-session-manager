@@ -1,0 +1,25 @@
+#!/bin/sh
+# Showcase guard: this PUBLIC repo may only contain docs and media.
+# Blocks any staged file that is not on the allowlist, so source code can't leak here by accident.
+# Enabled by: git config core.hooksPath .githooks
+
+allowed='(^|/)(README\.md|LICENSE|\.gitignore|\.gitattributes)$|^\.githooks/|\.(md|png|jpe?g|gif|webp|svg)$'
+
+blocked=$(git diff --cached --name-only --diff-filter=ACMR | grep -v -E "$allowed")
+if [ -n "$blocked" ]; then
+  echo "showcase guard: only docs and images are allowed in this public repo."
+  echo "Blocked file(s):"
+  echo "$blocked"
+  echo "Put code in the private code repo instead. Link to videos (YouTube/Loom) instead of committing them."
+  exit 1
+fi
+
+# Keep images reasonably small (GitHub renders README fast; repo stays light)
+for f in $(git diff --cached --name-only --diff-filter=ACMR); do
+  size=$(git cat-file -s ":$f" 2>/dev/null || echo 0)
+  if [ "$size" -gt 10485760 ]; then
+    echo "showcase guard: $f is larger than 10 MB. Compress it or host it elsewhere."
+    exit 1
+  fi
+done
+exit 0

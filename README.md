@@ -6,9 +6,7 @@
 
 ![Demo: scanner pictures are filed and renamed automatically, then approved](docs/demo.gif)
 
-**▶ Walkthrough video:** _link_
-
-> 🔒 Source code is private. **Available to prospective clients on request.** Message me on Upwork: _link_
+> 🔒 Source code is private. **Available to prospective clients on request.** Contact me through [Magdapio Technology Solutions on GitHub](https://github.com/magdapio-tech).
 
 ---
 
@@ -82,7 +80,7 @@ Sole developer: workflow design, data model and migrations, naming engine, folde
 ### Need something like this?
 
 I build desktop tools for production workflows: capture and scanning, batch processing, file organization and reporting, with interfaces your operators can use all day. I can adapt this to your naming rules, devices and folders.
-**Hire me on Upwork:** _link_
+**Get in touch:** [github.com/magdapio-tech](https://github.com/magdapio-tech)
 
 ---
 
@@ -124,7 +122,7 @@ Electron 45 · React 19 · TypeScript · SQLite（`node:sqlite`） · Vite · es
 ### お問い合わせ
 
 撮影・スキャン、バッチ処理、ファイル整理、レポートなど、制作現場のデスクトップツールを、操作する方が一日使える画面まで含めて開発します。命名規則、機器、フォルダ構成に合わせてカスタマイズ可能です。
-**Upworkでご連絡ください：** _link_
+**ご連絡はこちら：** [github.com/magdapio-tech](https://github.com/magdapio-tech)
 
 ---
 
